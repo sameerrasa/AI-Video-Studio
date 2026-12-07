@@ -1,0 +1,17 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Generated video and audio files
+output/
+
+# Backup folders
+backup_before_pipeline_*/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/

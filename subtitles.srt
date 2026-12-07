@@ -1,0 +1,16 @@
+﻿1
+00:00:00,000 --> 00:00:05,010
+Are you looking for better solutions for Supply Chain Managers?
+
+2
+00:00:05,010 --> 00:00:10,021
+Meet Supplier Risk AI.
+
+3
+00:00:10,021 --> 00:00:15,031
+AI analyzes supplier data and detects potential delivery delays and supply chain risks. Detect risks early and make better decisions.
+
+4
+00:00:15,031 --> 00:00:20,041
+Make smarter decisions. Take control with AI.
+
