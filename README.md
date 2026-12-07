@@ -132,6 +132,15 @@ These limitations define the current prototype scope and provide opportunities f
 
 The goal of AI Video Studio is to demonstrate how technical innovations can be transformed into accessible marketing content through a simple, automated, and cost-free local workflow.
 
+## Demo Video
+
+Watch AI Video Studio in action:
+
+[▶️ Watch the AI Video Studio Demo](https://raw.githubusercontent.com/sameerrasa/AI-Video-Studio/main/demo/AI-Video-Studio-Demo.mp4)
+
+The demo showcases the generated marketing video, including visual scenes, voice-over narration, and synchronized subtitles.
+You can also find the demo file in the [`demo/`](demo/) directory.
+
 **Built independently as a practical hackathon project.**
 
 ## Author
