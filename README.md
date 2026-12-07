@@ -1,96 +1,141 @@
-
 # AI Video Studio
 ### Transforming AI Demonstrators into Marketing Videos
 
-## Project Overview
+AI Video Studio is a free, locally running desktop application that transforms technical product descriptions and AI demonstrator information into short marketing videos.
 
-AI Video Studio is a free, locally running application that transforms AI demonstrator information into short marketing videos.
+The project aims to make technical innovations easier to communicate by turning product information into a structured video presentation with visuals, narration, and subtitles.
 
-Users can enter product information, select a language, and automatically generate a marketing video containing visual scenes, voiceover narration, and subtitles.
+## The Problem
 
-This project was developed as a solo hackathon project using free tools.
+Technical demonstrators and proof-of-concepts often contain valuable innovations, but explaining their benefits to customers, business stakeholders, or non-technical audiences can be challenging.
 
-## Features
+Creating professional marketing videos usually requires video editing skills, design tools, voice-over production, and additional resources.
 
-- Graphical user interface built with Python and Tkinter
-- English and German language selection
-- Automatic voiceover generation
-- Automated visual scene generation
-- Video rendering using FFmpeg
-- Automatic subtitle generation
-- Audio and video duration synchronization
-- Local processing without paid APIs or API keys
+AI Video Studio explores a simple and accessible approach to reducing this effort through a local video production workflow.
+
+## Key Features
+
+- **Simple Desktop Interface:** Enter product or demonstrator information through a graphical user interface.
+- **Bilingual Support:** English and German interface and narration options.
+- **Marketing Content:** Uses structured templates to turn product information into a marketing-oriented script.
+- **Four-Scene Video Structure:** Organizes the presentation into four visual scenes.
+- **Automatic Voice-over:** Generates narration using Windows built-in text-to-speech capabilities.
+- **Visual Scene Generation:** Creates video scene graphics using Python and Pillow.
+- **Subtitles:** Generates and integrates subtitles into the video.
+- **Audio Synchronization:** Uses the actual voice-over duration to synchronize scenes and subtitles.
+- **Local Processing:** Runs on the user's computer without requiring paid cloud APIs.
+
+## How It Works
+
+The application follows a local production pipeline:
+
+1. **Input:** Enter the product name, description, target audience, and business benefit.
+2. **Content Preparation:** Prepare marketing-oriented narration and a four-scene structure.
+3. **Voice-over Generation:** Convert the narration into speech using Windows Speech Synthesis.
+4. **Visual Production:** Generate scene images using Pillow.
+5. **Video Rendering:** Use FFmpeg to combine visuals, narration, and subtitles.
+6. **Output:** Produce a synchronized marketing video.
 
 ## Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Main application |
-| Tkinter | Graphical user interface |
+| Python | Main application logic |
+| Tkinter | Desktop graphical interface |
 | Pillow | Image and scene generation |
-| FFmpeg | Video rendering |
+| Windows Speech Synthesis | Text-to-speech narration |
+| FFmpeg | Video and audio processing |
 | FFprobe | Audio duration detection |
-| Windows System.Speech | Text-to-speech |
+| Git & GitHub | Version control and project hosting |
 
-## How It Works
-
-1. Enter the product name.
-2. Add the product description.
-3. Define the target audience.
-4. Describe the business benefit.
-5. Select English or German.
-6. Generate the voiceover.
-7. Create four visual scenes.
-8. Generate subtitles.
-9. Combine everything into an MP4 video.
-
-## Installation
-
-### Requirements
+## Requirements
 
 - Windows 10 or Windows 11
 - Python 3
-- FFmpeg and FFprobe
-- Pillow
+- FFmpeg and FFprobe installed and accessible through PATH
+- Pillow Python package
 
-### Install Pillow
+## Installation
 
-```powershell
+Clone the repository:
+
+```bash
+git clone https://github.com/sameerrasa/AI-Video-Studio.git
+```
+
+Open the project directory:
+
+```bash
+cd AI-Video-Studio
+```
+
+Install the required Python package:
+
+```bash
 pip install Pillow
 ```
 
-### Run the application
+Make sure FFmpeg and FFprobe are installed and available through the system PATH.
 
-```powershell
+## Run the Application
+
+Start the desktop application:
+
+```bash
 python app.py
 ```
+
+Enter your product information, select a language, and generate your marketing video.
 
 ## Project Structure
 
 ```text
-AI -Hackathon 2/
-├── app.py
-├── video_engine.py
-├── voiceover.py
-├── subtitles.srt
-├── README.md
-└── output/
+AI-Video-Studio/
+│
+├── app.py              # Desktop application and user interface
+├── video_engine.py     # Video production and synchronization
+├── voiceover.py        # Text-to-speech generation
+├── subtitles.srt       # Subtitle file
+├── README.md           # Project documentation
+└── .gitignore          # Git exclusions
 ```
 
-## Current Implementation
+Generated media files are stored locally in the output directory and are excluded from Git version control.
 
-The application uses a local, template-based video generation pipeline.
+## Current Implementation and Scope
 
-Marketing narration is assembled from predefined text templates and user-provided product information. Visual scenes are generated using Pillow, while FFmpeg combines the video, audio, and subtitles.
+This project was developed as a solo hackathon prototype with a focus on accessibility, practical implementation, and zero-cost tools.
 
-Voice generation uses Windows Speech Synthesis.
+The current implementation uses local, template-based content preparation rather than a cloud-based large language model.
 
-The current prototype does not use a cloud-based generative AI model or paid API.
+It demonstrates how several freely available technologies can be combined into an automated video production workflow.
+
+## Current Limitations
+
+- Marketing content is template-based and does not currently use a real generative AI model.
+- Visuals are programmatically generated rather than AI-generated cinematic footage.
+- Voice quality and available languages depend on installed Windows speech voices.
+- The application currently focuses on a simple four-scene video format.
+
+These limitations define the current prototype scope and provide opportunities for future development.
+
+## Future Improvements
+
+- Integration of optional local AI language models.
+- More flexible video templates and scene layouts.
+- Additional languages and voice options.
+- More advanced visual storytelling.
+- Custom branding, logos, and color themes.
+- More export formats and video resolutions.
 
 ## Project Goal
 
-To demonstrate how AI demonstrators can be transformed into accessible marketing videos through a simple, automated, and cost-free workflow.
+The goal of AI Video Studio is to demonstrate how technical innovations can be transformed into accessible marketing content through a simple, automated, and cost-free local workflow.
 
-## License
+**Built independently as a practical hackathon project.**
 
-Developed as a hackathon prototype.
+## Author
+
+**Sameer Rasa**
+
+GitHub: https://github.com/sameerrasa
